@@ -1,0 +1,522 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.infrastructure\\respository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|solutionrelative:misaquanlytaisan.infrastructure\\respository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.infrastructure\\respository\\assettyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|solutionrelative:misaquanlytaisan.infrastructure\\respository\\assettyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.infrastructure\\respository\\assetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|solutionrelative:misaquanlytaisan.infrastructure\\respository\\assetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.infrastructure\\respository\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|solutionrelative:misaquanlytaisan.infrastructure\\respository\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\services\\assettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\services\\assettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\services\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\services\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\services\\ibaseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\services\\ibaseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\services\\iassettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\services\\iassettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\services\\iassetservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\services\\iassetservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\repository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\repository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\repository\\iassettyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\repository\\iassettyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\repository\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\repository\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\interface\\repository\\iassetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\interface\\repository\\iassetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\entities\\assettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\entities\\assettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\entities\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\entities\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\dtos\\assettypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\dtos\\assettypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.core\\dtos\\assetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0473232C-2C10-4431-9445-4CF8DDC132D4}|MISAQuanLyTaiSan.Core\\MISAQuanLyTaiSan.Core.csproj|solutionrelative:misaquanlytaisan.core\\dtos\\assetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisanbe.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|solutionrelative:misaquanlytaisanbe.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisanbe.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|solutionrelative:misaquanlytaisanbe.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisanbe.api\\controllers\\assettypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|solutionrelative:misaquanlytaisanbe.api\\controllers\\assettypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisanbe.api\\controllers\\assetcontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|solutionrelative:misaquanlytaisanbe.api\\controllers\\assetcontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisanbe.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|solutionrelative:misaquanlytaisanbe.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.infrastructure\\typehandlers\\guidtypehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|solutionrelative:misaquanlytaisan.infrastructure\\typehandlers\\guidtypehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisan.infrastructure\\misaquanlytaisan.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F772564F-C897-4799-AEEE-7C39FE3F1A6B}|MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj|solutionrelative:misaquanlytaisan.infrastructure\\misaquanlytaisan.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|d:\\misaquanlytaisan\\project_full_fe_be-main\\project_be-main\\misaquanlytaisanbe.api\\misaquanlytaisanbe.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B58B2B33-0E07-4CED-9786-595B0BAC8655}|MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj|solutionrelative:misaquanlytaisanbe.api\\misaquanlytaisanbe.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\BaseService.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Services\\BaseService.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\BaseService.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Services\\BaseService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:21:15.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Services\\DepartmentService.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:12:36.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssetRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:16:04.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssetTypeRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetTypeRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetTypeRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetTypeRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Infrastructure\\Respository\\AssetTypeRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:02:47.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Infrastructure\\Respository\\BaseRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\BaseRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Infrastructure\\Respository\\BaseRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T07:03:53.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Infrastructure\\Respository\\DepartmentRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\Respository\\DepartmentRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Infrastructure\\Respository\\DepartmentRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:12:11.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssetTypeService.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\AssetTypeService.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Services\\AssetTypeService.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\AssetTypeService.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Services\\AssetTypeService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:33:57.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssetService.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\AssetService.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Services\\AssetService.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Services\\AssetService.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Services\\AssetService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:21:46.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IDepartmentService.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IDepartmentService.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:11:37.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBaseServices.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IBaseServices.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IBaseServices.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IBaseServices.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IBaseServices.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:19:59.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAssetTypeService.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetTypeService.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetTypeService.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetTypeService.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:32:59.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAssetServices.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetServices.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetServices.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetServices.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Services\\IAssetServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:20:13.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IDepartmentRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IDepartmentRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:10:44.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAssetTypeRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetTypeRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetTypeRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetTypeRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetTypeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:02:16.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IBaseRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IBaseRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:19:08.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAssetRepository.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetRepository.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetRepository.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetRepository.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Interface\\Repository\\IAssetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:19:18.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Entities\\Department.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Entities\\Department.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Entities\\Department.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:18:13.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AssetType.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Entities\\AssetType.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Entities\\AssetType.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Entities\\AssetType.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Entities\\AssetType.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:18:23.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Asset.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Entities\\Asset.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Entities\\Asset.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Entities\\Asset.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Entities\\Asset.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:18:03.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DepartmentDto.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Dtos\\DepartmentDto.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Dtos\\DepartmentDto.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Dtos\\DepartmentDto.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Dtos\\DepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:17:14.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AssetTypeDto.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Dtos\\AssetTypeDto.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Dtos\\AssetTypeDto.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Dtos\\AssetTypeDto.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Dtos\\AssetTypeDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:17:30.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AssetDto.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Dtos\\AssetDto.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Core\\Dtos\\AssetDto.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Core\\Dtos\\AssetDto.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Core\\Dtos\\AssetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:16:59.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSanBE.api\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSanBE.api\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:21:19.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSanBE.api\\Controllers\\BaseController.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSanBE.api\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:22:39.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AssetTypeController.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\AssetTypeController.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSanBE.api\\Controllers\\AssetTypeController.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\AssetTypeController.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSanBE.api\\Controllers\\AssetTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:21:53.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AssetController.cs.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\AssetController.cs.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSanBE.api\\Controllers\\AssetController.cs.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Controllers\\AssetController.cs.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSanBE.api\\Controllers\\AssetController.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:23:00.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Program.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSanBE.api\\Program.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\Program.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSanBE.api\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T12:54:40.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GuidTypeHandler.cs",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\TypeHandlers\\GuidTypeHandler.cs",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Infrastructure\\TypeHandlers\\GuidTypeHandler.cs",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\TypeHandlers\\GuidTypeHandler.cs",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Infrastructure\\TypeHandlers\\GuidTypeHandler.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAADwvzkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:56:05.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MISAQuanLyTaiSan.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj",
+              "RelativeToolTip": "MISAQuanLyTaiSan.Infrastructure\\MISAQuanLyTaiSan.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T13:08:52.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MISAQuanLyTaiSanBE.api.csproj",
+              "DocumentMoniker": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj",
+              "RelativeDocumentMoniker": "MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj",
+              "ToolTip": "D:\\MISAQuanLyTaiSan\\project_full_fe_be-main\\project_BE-main\\MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj",
+              "RelativeToolTip": "MISAQuanLyTaiSanBE.api\\MISAQuanLyTaiSanBE.api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T13:09:44.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

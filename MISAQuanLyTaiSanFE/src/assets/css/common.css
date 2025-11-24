@@ -1,0 +1,159 @@
+.d-flex {
+  display: flex;
+}
+.flex-direction-row {
+  flex-direction: row;
+}
+
+.flex-direction-column {
+  flex-direction: column;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.justify-content-space-between {
+  justify-content: space-between;
+}
+
+.justify-content-space-around {
+  justify-content: space-around;
+}
+
+.justify-content-flex-end {
+  justify-content: flex-end;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.w-100 {
+  width: 100%;
+}
+.h-100 {
+  height: 100%;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.rounding {
+  border-radius: 50%;
+}
+
+.sidebar-menu {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.none-text-decoration {
+  text-decoration: none;
+}
+
+.active {
+  background-color: #007bff;
+}
+
+.margin-left-right-5 {
+  margin: 0 5px;
+}
+
+.margin-right-5 {
+  margin-right: 5px;
+}
+
+.btn-normal {
+  padding: 8px;
+  width: 50px;
+  height: 35px;
+  background-color: transparent;
+  border: 1px solid rgb(94, 93, 93);
+  border-radius: 5px;
+}
+
+.size20 {
+  font-size: 20px;
+}
+
+.btn-primary {
+  background-color: rgb(74, 149, 248);
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+}
+
+.btn-primary:hover {
+  background-color: #004fa3;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.btn i {
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+}
+
+.btn--primary {
+  background-color: var(--ms-primary);
+  color: #ffffff;
+  border-color: var(--ms-primary);
+  box-shadow: var(--ms-shadow);
+}
+
+/* .btn--primary:hover {
+ 
+  border-color: var(--ms-primary-dark);
+} */
+
+.btn--ghost {
+  background-color: #ffffff;
+  color: var(--ms-text);
+  border-color: var(--ms-border);
+}
+
+.btn--ghost:hover {
+  border-color: var(--ms-primary);
+  color: var(--ms-primary);
+}
+
+.btn--danger {
+  color: #ff4d4f;
+  border-color: #ff4d4f;
+  background-color: #fff;
+}
+
+.btn--danger:hover {
+  background-color: #fff5f5;
+}
+
+.border-right {
+  border-right: 1px solid rgba(58, 58, 58, 0.151);
+}
+
+.gap {
+  gap: 10px;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}

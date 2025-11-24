@@ -1,0 +1,94 @@
+[
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.AssetController",
+    "Method": "InsertAsset",
+    "RelativePath": "api/Asset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assetDto",
+        "Type": "MISAQuanLyTaiSan.Core.Dtos.AssetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Asset, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IAssetService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/Asset",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Asset, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IAssetService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAssetsForGrid",
+    "RelativePath": "api/Asset/grid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.AssetType, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetTypeDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IBaseService\u00602[[MISAQuanLyTaiSan.Core.Entities.AssetType, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetTypeDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/AssetType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.AssetTypeController",
+    "Method": "GetById",
+    "RelativePath": "api/AssetType/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.AssetType, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetTypeDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IBaseService\u00602[[MISAQuanLyTaiSan.Core.Entities.AssetType, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetTypeDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAssetsForGrid",
+    "RelativePath": "api/AssetType/grid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Department, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.DepartmentDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IDepartmentService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/Department",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Department, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.DepartmentDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IDepartmentService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAssetsForGrid",
+    "RelativePath": "api/Department/grid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

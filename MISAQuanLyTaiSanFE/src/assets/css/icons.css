@@ -1,0 +1,267 @@
+/* icon sidebar  */
+.icon-app {
+  background-image: url('../images/qlts-icon.svg');
+  background-repeat: no-repeat;
+  background-position: -20px -680px;
+  width: 36px;
+  height: 36px;
+}
+
+.icon-monitor {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -21px -153px;
+  width: 22px;
+  height: 22px;
+}
+
+.icon-assets {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -65px -197px;
+  width: 22px;
+  height: 22px;
+}
+
+.icon-infrastructure {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -110px -153px;
+  width: 21px;
+  height: 23px;
+}
+
+.icon-maintenance {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -153px -153px;
+  width: 21px;
+  height: 23px;
+}
+
+.icon-data {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -197px -155px;
+  width: 22px;
+  height: 18px;
+}
+
+.icon-search {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -241px -153px;
+  background-color: currentColor;
+  width: 22px;
+  height: 22px;
+}
+
+.icon-analytics {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -329px -153px;
+  width: 22px;
+  height: 22px;
+}
+
+.icon-down {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -158px -249px;
+  width: 12px;
+  height: 7px;
+  background-color: #ffffff;
+}
+
+/* icon header  */
+.icon-arrow-down-up {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -204px -332px;
+  width: 8px;
+  height: 16px;
+}
+
+.icon-sound {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -332px -109px;
+  background-color: black;
+  width: 16px;
+  height: 20px;
+}
+
+.icon-store {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -199px -23px;
+  width: 18px;
+  height: 18px;
+  background-color: black;
+}
+
+.icon-help {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -67px -67px;
+  width: 18px;
+  height: 18px;
+  background-color: black;
+}
+
+.icon-user {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -23px -23px;
+  width: 18px;
+  height: 18px;
+  background-color: black;
+}
+
+.icon-arrow-down {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -72px -338px;
+  background-color: currentColor;
+  width: 8px;
+  height: 5px;
+}
+
+/* icon header content  */
+.icon-look {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -241px -153px;
+  width: 22px;
+  height: 22px;
+  background-color: currentColor;
+}
+
+.icon-fillter {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -243px -69px;
+  width: 17px;
+  height: 16px;
+}
+
+.icon-export-excel {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -287px -111px;
+  width: 18px;
+  height: 17px;
+}
+
+.icon-delete {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -463px -111px;
+  width: 18px;
+  height: 18px;
+}
+
+/* icon in table  */
+.icon-edit {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -156px -68px;
+  width: 16px;
+  height: 16px;
+}
+
+.icon-replicate {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -244px -112px;
+  width: 16px;
+  height: 16px;
+}
+
+/* icon pagination */
+.icon-left {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -28px -246px;
+  width: 8px;
+  height: 12px;
+}
+
+.icon-right {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -72px -246px;
+  width: 8px;
+  height: 12px;
+}
+
+/* icon modal popup  */
+.icon-warning {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -416px -66px;
+  width: 24px;
+  height: 20px;
+}
+.icon-success {
+  mask-image: url('../images/ICON.svg');
+  mask-repeat: no-repeat;
+  mask-position: 0 -408px;
+  width: 48px;
+  height: 48px;
+}
+
+.icon-check {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -416px -66px;
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+}
+
+.icon-arrow-left {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -28px -246px;
+  width: 8px;
+  height: 12px;
+  background-color: currentColor;
+}
+
+.icon-arrow-right {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -72px -246px;
+  width: 8px;
+  height: 12px;
+  background-color: currentColor;
+}
+
+.icon-add {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -20px -680px;
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+}
+
+/* icon form add  */
+
+.icon-exit {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -375px -287px;
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+}
+.icon-calandar {
+  mask-image: url('../images/qlts-icon.svg');
+  mask-repeat: no-repeat;
+  mask-position: -287px -67px;
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+}

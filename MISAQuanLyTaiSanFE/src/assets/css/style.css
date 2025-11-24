@@ -1,0 +1,32 @@
+:root {
+  --ms-primary: #1aa4c8;
+  --ms-primary-dark: #017148;
+  --ms-border: #d5d8e1;
+  --ms-border-light: #e6e8ef;
+  --ms-background: #f5f6fb;
+  --ms-text-secondary: #5e6278;
+  --ms-surface: #ffffff;
+  --ms-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+  --ms-radius: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 13px;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ms-text);
+}
+
+body {
+  background-color: var(--ms-background);
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: var(--ms-background);
+  display: flex;
+  flex-direction: row;
+}
